@@ -548,15 +548,15 @@
   }
  },
  "COGT": {
-  "price": 39.01,
-  "chg_pct": 0.5931,
+  "price": 39.08,
+  "chg_pct": 0.1794,
   "lo52": 13.78,
   "hi52": 43.73,
   "mcap": "5.49B",
-  "vol": 2902836.0,
-  "asof": "2026-12-02",
+  "vol": 2834646.0,
+  "asof": "2026-12-03",
   "ccy": "USD",
-  "prev_close": 38.78,
+  "prev_close": 39.01,
   "source": "alpha_vantage",
   "stale": false,
   "sma50": 36.52,
@@ -2330,7 +2330,7 @@
  },
  "_meta": {
   "source": "Alpha Vantage REST via scripts/refresh_market.py",
-  "refreshed": "2026-12-03T21:05:48Z",
+  "refreshed": "2026-12-04T10:44:49Z",
   "macro": {
    "regime": "risk on (provisional)",
    "note": "XBI within 4 per cent of its 52 week high on 4 Sep; moving averages and implied volatility not verified.",
@@ -2339,7 +2339,7 @@
   "calls": {
    "quotes": 1,
    "overviews": 0,
-   "dailies": 5
+   "dailies": 0
   }
  }
 }
