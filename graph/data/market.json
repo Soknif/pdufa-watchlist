@@ -822,15 +822,15 @@
   }
  },
  "MLYS": {
-  "price": 13.99,
-  "chg_pct": 3.2472,
+  "price": 13.4,
+  "chg_pct": -4.2173,
   "lo52": 22.3,
   "hi52": 47.65,
   "mcap": "2.09B",
-  "vol": 1926164.0,
-  "asof": "2026-12-09",
+  "vol": 1840148.0,
+  "asof": "2026-12-10",
   "ccy": "USD",
-  "prev_close": 13.55,
+  "prev_close": 13.99,
   "source": "alpha_vantage",
   "stale": false,
   "sma50": 26.86,
@@ -2330,7 +2330,7 @@
  },
  "_meta": {
   "source": "Alpha Vantage REST via scripts/refresh_market.py",
-  "refreshed": "2026-12-10T09:52:42Z",
+  "refreshed": "2026-12-11T11:01:47Z",
   "macro": {
    "regime": "risk on (provisional)",
    "note": "XBI within 4 per cent of its 52 week high on 4 Sep; moving averages and implied volatility not verified.",
